@@ -3,12 +3,13 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The fridge as the only witness awake: it counts the visits, knows the
-// leftovers are not the point, and lands the real reason in the last
-// clause — specific, a little cruel, and recognisable to anyone who has
-// stood in that light.
+// The fridge is the only witness awake, and it keeps receipts: a visit
+// count, leftovers that have not changed, and the real errand named
+// last. Three short beats — evidence, denial, verdict — so the final
+// clause lands as the punchline instead of an explanation. "Door open"
+// puts the reader in that cold light before the fridge even speaks.
 const entry: string =
-  "Fridge, 3:07 AM: 'Fourth visit tonight. The leftovers haven't changed. Whatever you're avoiding still hasn't texted back.'";
+  "Fridge, 3:07 AM, door open: 'Fourth visit. The leftovers haven't changed, you're not hungry, and he still hasn't texted back.'";
 
 // Gate: entry.txt must be 1-160 characters, one unpadded line.
 if (entry.length < 1 || entry.length > 160) {
